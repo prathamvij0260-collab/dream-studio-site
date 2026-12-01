@@ -1,0 +1,15 @@
+/* Scoped to the new business card collection; no changes to other categories. */
+.dsp-card-collection { max-width: 1400px; margin: 0 auto 24px; color: var(--viewer-fg, #f5efe6); }
+.dsp-card-header { margin: 0 0 32px; max-width: 760px; }
+.dsp-card-header h3, .dsp-inspiration-heading { font-family: var(--serif, Georgia, serif); font-size: clamp(2.2rem, 4.5vw, 4.3rem); font-weight: 500; line-height: 1; letter-spacing: -.045em; margin: 12px 0; }
+.dsp-card-header > p:last-child { color: var(--viewer-muted, #aaa); line-height: 1.6; }
+.dsp-card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.dsp-card-item { margin: 0; overflow: hidden; border: 1px solid var(--viewer-line, #333); border-radius: 6px; background: var(--viewer-card, #151515); }
+.dsp-card-item img { display: block; width: 100%; height: auto; aspect-ratio: 3/2; object-fit: contain; }
+.dsp-card-item figcaption { padding: clamp(18px, 2.4vw, 32px); }
+.dsp-card-item figcaption > span { color: #d7b777; font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 750; }
+.dsp-card-item h4 { font-family: var(--serif, Georgia, serif); font-size: clamp(1.5rem, 2.5vw, 2.45rem); font-weight: 500; line-height: 1.05; margin: 10px 0 12px; letter-spacing: -.025em; }
+.dsp-card-item figcaption p { margin: 0; color: var(--viewer-muted, #aaa); font-size: .95rem; line-height: 1.55; }
+.dsp-card-feature { grid-column: 1/-1; display: grid; grid-template-columns: 1.55fr 1fr; align-items: center; }
+.dsp-inspiration-heading { font-size: clamp(1.9rem, 3vw, 3rem); margin: 75px 0 24px; }
+@media (max-width: 760px) { .dsp-card-grid { grid-template-columns: 1fr; gap: 20px; } .dsp-card-feature { display: block; } .dsp-inspiration-heading { margin-top: 48px; } }
