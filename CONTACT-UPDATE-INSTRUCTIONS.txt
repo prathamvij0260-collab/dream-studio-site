@@ -1,0 +1,24 @@
+DREAM STUDIO PRINT — CONTACT UPDATE
+
+Confirmed public details:
+Dream Studio Print
+438-337-9508
+printworks.dsp@gmail.com
+Instagram: @_dreamstudioprint
+
+Apply to prathamvij0260-collab/dream-studio-site.
+Unzip first. In GitHub, choose Add file > Upload files and upload the extracted contents to the repository root. Preserve the api folder structure, so api/quote.js replaces the existing file inside api. Commit the changes. Vercel should automatically deploy the update.
+
+Files replaced:
+index.html
+script.js
+privacy.html
+terms.html
+quote.js
+api/quote.js
+
+Quote enquiries now go to printworks.dsp@gmail.com. Existing GMAIL_USER and GMAIL_APP_PASSWORD remain unchanged; these authenticate the sender and do not need to match the recipient. No credentials are included.
+
+Do not delete other repository files. Keep google9efb79fbedc236ef.html, robots.txt, sitemap.xml, stylesheets, images and Vercel settings.
+
+Verification completed: JavaScript syntax, structured contact metadata, no old handles/emails in tracked text files, both quote handlers route to the new recipient (mock mail transport; no email sent).

@@ -16,6 +16,6 @@ module.exports = async function handler(req, res) {
   const transporter=nodemailer.createTransport({service:'gmail',auth:{user:gmailUser,pass:gmailAppPassword}});
   const subject=`Dream Studio Print quote request — ${business || name}`;
   const text=['New quote request from the Dream Studio Print website','',`Name: ${name}`,`Business: ${business || 'Not provided'}`,`Email: ${email}`,`Phone: ${phone || 'Not provided'}`,`Location: ${location}`,`Service: ${service}`,`Estimated quantity: ${quantity || 'Not provided'}`,`Preferred timing: ${timing || 'Not provided'}`,'','Project details:',message].join('\n');
-  try { await transporter.sendMail({from:`Dream Studio Print Website <${gmailUser}>`,to:'dreamstudio194@gmail.com',replyTo:email,subject,text}); return res.status(200).json({ok:true}); }
+  try { await transporter.sendMail({from:`Dream Studio Print Website <${gmailUser}>`,to:'printworks.dsp@gmail.com',replyTo:email,subject,text}); return res.status(200).json({ok:true}); }
   catch (error) { console.error('Quote email failed:',error); return res.status(500).json({error:'Unable to send the quote request right now.'}); }
 };
